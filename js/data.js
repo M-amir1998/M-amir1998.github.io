@@ -132,7 +132,7 @@ const SITE_DATA = {
     },
     {
       year: "2026",
-      title: "Post-Fusion Verification for Ghost Object Mitigation in Cooperative Perception: An LLM-based Approach",
+      title: "Post-Fusion Verification for Ghost Object Mitigation in Cooperative Perception: LLM-based Approach",
       authors: "A. Mohammadisarab et al.",
       venue: "In preparation",
       url: null,
