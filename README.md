@@ -19,7 +19,7 @@ Almost everything you'll ever want to change lives in **`js/data.js`**:
 | Publications | `SITE_DATA.publications` |
 | Bio, about text, social links, email | `index.html` |
 | Profile photo | replace `images/profile.jpg` |
-| CV | replace `files/Amir_Mohammadisarab_CV.pdf` (keep the same filename, or update the link in `index.html`) |
+| CV | replace `files/CV_Amir_Mohammadisarab.pdf` (keep the same filename, or update the link in `index.html`) |
 
 ## Structure
 

@@ -40,7 +40,7 @@ const SITE_DATA = {
       badge: "PhD Research",
       title: "Cooperative Perception for Connected Automated Vehicles",
       description:
-        "My doctoral research at UWICORE (UMH): fusing onboard sensors with V2X data so connected " +
+        "My doctoral research at Miguel Hernández University of Elche: fusing onboard sensors with V2X data so connected " +
         "automated vehicles can perceive beyond their own field of view — and understanding when that " +
         "fusion helps, when it hurts, and how shared detections should be validated before a vehicle " +
         "acts on them. Published at IEEE VTC 2025-Spring and IEEE CSCN 2025.",
@@ -52,7 +52,7 @@ const SITE_DATA = {
       demo: null,
     },
     {
-      badge: "Research Project · UWICORE",
+      badge: "Research Project",
       title: "Cognitive Digital Twins for Autonomous Mobility",
       description:
         "Research assistant on \"Cognitive Digital Twins based on 5G and AI for Autonomous Mobility " +
@@ -89,16 +89,16 @@ const SITE_DATA = {
     {
       date: "2024 — Present",
       title: "PhD, Telecommunication Engineering",
-      where: "Miguel Hernández University of Elche · UWICORE Laboratory, Spain",
+      where: "Miguel Hernández University of Elche, Spain",
       text:
-        "Thesis: \"Knowledge Generation for Connected and Automated Driving\", under the supervision " +
-        "of Prof. Javier Gozalvez. Cooperative perception, multisensor fusion and AI for safer " +
+        "Thesis: \"Knowledge Generation for Connected and Automated Driving\". " +
+        "Cooperative perception, multisensor fusion and AI for safer " +
         "autonomous mobility. Funded by a 4-year UMH PhD grant.",
     },
     {
       date: "2023 — Present",
       title: "Research Assistant",
-      where: "UWICORE, Miguel Hernández University of Elche, Spain",
+      where: "Miguel Hernández University of Elche, Spain",
       text:
         "Working on \"Cognitive Digital Twins based on 5G and AI for Autonomous Mobility and " +
         "Manufacturing Systems\" (MICIU/AEI, EU NextGenerationEU/PRTR).",
@@ -108,9 +108,8 @@ const SITE_DATA = {
       title: "MSc, Telecommunication Engineering",
       where: "Tarbiat Modares University, Tehran, Iran",
       text:
-        "Thesis: \"AI-based Resource Management for Critical IIoT Use Cases\" under Dr. Nader Mokari. " +
-        "GPA 4/4 (18.12/20), ranked 3rd of the class. Research assistant at the Wireless " +
-        "Communication Lab (2021–2023).",
+        "Thesis: \"AI-based Resource Management for Critical IIoT Use Cases\". " +
+        "GPA 4/4 (18.12/20), ranked 3rd of the class. Research assistant (2021–2023).",
     },
     {
       date: "2016 — 2020",
@@ -124,6 +123,20 @@ const SITE_DATA = {
 
   /* Publications — newest first. url: link to the paper; null greys it out. */
   publications: [
+    {
+      year: "2026",
+      title: "Ghost-Object Mitigation in V2X Cooperative Perception through Object Filtering and Multi-Stage Association",
+      authors: "A. Mohammadisarab et al.",
+      venue: "In preparation",
+      url: null,
+    },
+    {
+      year: "2026",
+      title: "Post-Fusion Verification for Ghost Object Mitigation in Cooperative Perception: An LLM-based Approach",
+      authors: "A. Mohammadisarab et al.",
+      venue: "In preparation",
+      url: null,
+    },
     {
       year: "2025",
       title: "How the Fusion of Onboard Sensors and V2X Data can improve (or not) the Cooperative Perception of Connected Automated Vehicles",
@@ -144,13 +157,6 @@ const SITE_DATA = {
       authors: "Y. Eghbali, A. Mohammadisarab, H. Zarini, M. Robat Mili, E. Basar, M. Di Renzo, H. Wymeersch",
       venue: "IEEE Transactions on Vehicular Technology",
       url: "https://ieeexplore.ieee.org/document/10924441",
-    },
-    {
-      year: "2025",
-      title: "Long-Term Resource Allocation for Solar-Powered Age-Optimized LEO Satellite SWIPT Systems",
-      authors: "H. Zarini, A. Mohammadisarab, M. Farajzadeh Dehkordi, M. Robat Mili, A. Movaghar, S. Chatzinotas, I. Krikidis",
-      venue: "Under review — IEEE Transactions on Wireless Communications",
-      url: null,
     },
     {
       year: "2024",
